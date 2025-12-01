@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Timetable Flow - Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Timetable Flow - Dashboard</h1>
+    <a href="index.html" class="btn-logout">Se déconnecter</a>
+  </header>
+
+  <section class="upload-section">
+    <h2>Upload des fichiers</h2>
+    <form id="upload-form">
+      <label>Enseignants</label>
+      <input type="file" name="teachers_file" accept=".xlsx,.xls,.csv" required>
+
+      <label>Salles</label>
+      <input type="file" name="rooms_file" accept=".xlsx,.xls,.csv" required>
+
+      <label>Matières</label>
+      <input type="file" name="subjects_file" accept=".xlsx,.xls,.csv" required>
+
+      <label>Groupes</label>
+      <input type="file" name="groups_file" accept=".xlsx,.xls,.csv" required>
+
+      <label>Créneaux</label>
+      <input type="file" name="timeslots_file" accept=".xlsx,.xls,.csv" required>
+
+      <label>Fichiers supplémentaires</label>
+      <input type="file" name="extra_files" multiple accept=".xlsx,.xls,.csv,.pdf,.png,.jpg,.jpeg,.txt">
+
+      <button type="submit">Générer les emplois du temps</button>
+    </form>
+  </section>
+
+  <section class="results-section">
+    <h2>Emplois du temps générés</h2>
+    <div id="schedules-container"></div>
+
+    <h2>Suggestions IA</h2>
+    <ul id="suggestions-list"></ul>
+
+    <button id="export-btn">Exporter les emplois du temps</button>
+  </section>
+</body>
+</html>
